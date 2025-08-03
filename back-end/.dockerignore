@@ -1,0 +1,6 @@
+# Ignore node_modules and other local development files
+frontend/node_modules
+frontend/dist
+.git
+.vscode
+README.md
